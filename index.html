@@ -10,17 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <title>Guiftness</title>
 
-    
 </head>
-<body>
+<body hidden>
     <aside class="sidebar">
         <div class="logo">
             <i class="fa-solid fa-dumbbell"></i>
             <div class="texto-logo">
                 <h2>DASHBOARD</h2>
                 <span>FITNESS</span>
+            </div>
+
+
         </div>
-        </div>
+
+                                    <button type="button" id="btn-logout" class="btn-logout">
+                    <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                    Sair
+                </button>
        
         </aside>
       
@@ -32,6 +38,7 @@
                     <p>Acompanhe seus treinos e sua evolução.</p>
 
                 </div>
+
             </header>
             <section class="cards">
                 <article class="card">
@@ -217,7 +224,10 @@
 
         </nav>
         <script src="js/home.js"></script>
+
+        <script type="module" src="js/proteger-dashboard.js"></script>
+        <script type="module" src="js/logout.js"></script>
 </body>
 </html>
 
-  
+

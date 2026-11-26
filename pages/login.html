@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <title>Login | Guiftness</title>
+</head>
+<body>
+
+    <header class="login-header">
+
+        <div class="login-logo">
+            <i class="fa-solid fa-dumbbell"></i>
+
+            <h1>Gui<span>ftness</span></h1>
+        </div>
+
+        <p>Sua <span>evolução</span>, nossa missão.</p>
+
+    </header>
+
+
+    <main class="login-main">
+
+        <section class="login-card">
+
+            <div class="login-icon">
+                <i class="fa-solid fa-dumbbell"></i>
+            </div>
+
+            <div class="login-titulo">
+                <h2>Bem-vindo de volta!</h2>
+                <p>Faça login para continuar sua jornada.</p>
+            </div>
+
+
+        <form id="login-form" class="login-form">
+
+            <div class="campo-grupo">
+                
+
+                <div class="campo-input">
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="campo-grupo">
+                
+
+                <div class="campo-input">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Digite sua senha"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="toggle-senha"
+                        aria-label="Mostrar senha"
+                        class="mostrar-senha"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-login">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Entrar
+            </button>
+
+        </form>
+
+
+    <div class="login-separador">
+        <span>ou</span>
+    </div>
+
+    <button type="button" id="btn-google" class="btn-google" >
+        <i class="fa-brands fa-google"></i>
+        Entrar com Google
+    </button>
+
+    <div class="login-cadastro">
+        <p>Não tem uma conta?</p>
+        <a href="cadastro.html">Cadastre-se agora
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        
+
+    </div>
+
+
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../js/login.js"></script>
+</body>
+</html>
