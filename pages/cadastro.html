@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/cadastro.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <title>Cadastrar-se | Guiftness</title>
+</head>
+<body>
+
+    <header class="login-header">
+
+        <div class="login-logo">
+            <i class="fa-solid fa-dumbbell"></i>
+
+            <h1>Gui<span>ftness</span></h1>
+        </div>
+
+        <p>Sua <span>evolução</span>, nossa missão.</p>
+
+    </header>
+
+    <main class="login-main">
+
+        <section class="login-card">
+
+            <div class="login-icon">
+                <i class="fa-solid fa-user-plus"></i>
+            </div>
+
+            <div class="login-titulo">
+                <h2>Crie sua conta</h2>
+                <p>Comece sua jornada com Guiftness.</p>
+            </div>
+
+            <form id="cadastro-form" class="login-form">
+
+                <!-- Nome completo -->
+                <div class="campo-grupo">
+                    <div class="campo-input">
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- E-mail -->
+                <div class="campo-grupo">
+                    <div class="campo-input">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Digite seu e-mail"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Senha -->
+                <div class="campo-grupo">
+                    <div class="campo-input">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            placeholder="Crie uma senha"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Confirmar senha -->
+                <div class="campo-grupo">
+                    <div class="campo-input">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="confirmar-senha"
+                            name="confirmar-senha"
+                            placeholder="Confirme sua senha"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Criar conta
+                </button>
+
+            </form>
+
+            <div id="mensagem-cadastro" 
+                role="status" 
+                aria-live="polite"
+                class="mensagem-cadastro">
+            </div>
+
+            <div class="login-cadastro">
+                <p>Já tem uma conta?</p>
+
+                <a href="login.html">
+                    Fazer login
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../js/cadastro.js"></script>
+
+</body>
+</html>
