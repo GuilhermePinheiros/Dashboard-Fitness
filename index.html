@@ -14,7 +14,25 @@
 <body hidden>
     <aside class="sidebar">
         <div class="logo">
-            <i class="fa-solid fa-dumbbell"></i>
+
+    <a href="pages/perfil.html">
+        <img
+            id="foto-perfil-dashboard"
+            class="dashboard__profile-image"
+            src=""
+            alt="Foto do perfil"
+            hidden
+        >
+
+        <i
+            id="icone-perfil-dashboard"
+            class="fa-solid fa-user"
+        ></i>
+
+        <span>Perfil</span>
+    </a>
+            
+
             <div class="texto-logo">
                 <h2>DASHBOARD</h2>
                 <span>FITNESS</span>
@@ -23,10 +41,10 @@
 
         </div>
 
-                                    <button type="button" id="btn-logout" class="btn-logout">
-                    <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
-                    Sair
-                </button>
+            <button type="button" id="btn-logout" class="btn-logout">
+                <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                Sair
+            </button>
        
         </aside>
       
@@ -211,10 +229,7 @@
                 <span>Favoritos</span>
             </a>
  -->
-            <a href="pages/perfil.html">
-                <i class="fa-solid fa-user"></i>
-                <span>Perfil</span>
-            </a>
+
 
             <a href="pages/configuracoes.html">
                 <i class="fa-solid fa-gear"></i>
@@ -227,6 +242,7 @@
 
         <script type="module" src="js/proteger-dashboard.js"></script>
         <script type="module" src="js/logout.js"></script>
+        <script type="module" src="js/avatar-dashboard.js"></script>
 </body>
 </html>
 

@@ -26,6 +26,27 @@
     --home-sombra-card: rgba(0, 110, 255, .25);
 }
 
+
+/* Avatar  */
+.dashboard__profile-image {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid var(--cor-destaque);
+}
+
+.dashboard__profile-image[hidden] {
+    display: none;
+}
+
+/* Garantido que o ícone seja ocultado */
+
+#icone-perfil-dashboard[hidden] {
+    display: none;
+}
+
 /* =========================
    LOGO
    ========================= */
