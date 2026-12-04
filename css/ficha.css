@@ -50,6 +50,12 @@
 
 
 /* cabeçalho  */
+.pagina-treinos {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+}
+
 .cabecalho-treinos {
     display: flex;
 
@@ -596,9 +602,22 @@ FIILTRO OBJETIVO
 
 
 /* Card da minhas fichas, faz duas colunas no desktop */
-@media (min-width: 1024px) {
+
+
+/* Telas intermediárias */
+@media (min-width: 700px) {
     .lista-treinos {
-        grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .campo-busca-treinos input {
+        width: 100%;
+    }
+    .lista-treinos {
+        grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
     }
 }
 

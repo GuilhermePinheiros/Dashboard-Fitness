@@ -86,8 +86,16 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
 }
 
+main {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+}
 
 .titulo-home {
     font-size: 11px;

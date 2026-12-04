@@ -189,3 +189,15 @@ main {
     }
 }
 }
+
+
+@media (min-width: 1024px) {
+    .menu-inferior {
+        width: min(720px, calc(100% - 48px));
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+        border: 1px solid rgba(0, 110, 255, .25);
+        border-radius: 70px;
+    }
+}

@@ -157,6 +157,12 @@
    ÁREA PRINCIPAL
    ========================= */
 
+.conteudo {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+}
+
 .area-principal {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -987,7 +993,7 @@
    ========================= */
 /* Rolagem da biblioteca de exercícios */
 .lista-exercicio {
-    max-height: 360px;
+    max-height: 460px;
     overflow-y: auto;
     padding-right: 8px;
     overscroll-behavior: contain;
@@ -1045,4 +1051,21 @@
 
     box-shadow:
         0 0 20px rgba(0, 110, 255, .35);
+}
+
+
+/* =========================
+   LAYOUT EM TELAS GRANDES
+   ========================= */
+
+@media (min-width: 1024px) {
+    .area-principal {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .lista-exercicio {
+    max-height: 700px;
+    }
 }
